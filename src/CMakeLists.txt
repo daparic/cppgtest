@@ -6,6 +6,10 @@ if(CPPTEST_COVERAGE)
     include("${CMAKE_CURRENT_LIST_DIR}/cmake/cpptest-coverage.cmake")
 endif()
 
+if(CPPTEST_PROJECT)
+    include("${CMAKE_CURRENT_LIST_DIR}/cmake/cpptest-project.cmake")
+endif()
+
 if(GTEST_ENABLE)
     include(FetchContent)
     

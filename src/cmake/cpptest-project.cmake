@@ -18,7 +18,7 @@ function(cpptest_add_executable TARGET)
     ${ARGN}
   )
   if(NOT _CPPTEST_COMPILER_ID)
-      set(CPPTEST_COMPILER_ID gcc_10-64)
+      set(CPPTEST_COMPILER_ID gcc_13-64)
   else()
       set(CPPTEST_COMPILER_ID "${_CPPTEST_COMPILER_ID}")
   endif()
