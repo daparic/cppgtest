@@ -5,5 +5,12 @@ Generate report.html:
 - cmake --build build/
 - build/main
 - ls -l ../cpptest-coverage/main/main.clog
-- cmake --build build/ --target cpptest_coverage_report
+
+- cmake -B build2 -S . -DCPPTEST_COVERAGE=ON
+- cmake --build build2/
+- build2/main
+- ls -l ../cpptest-coverage/main/main.clog
+
+- cmake --build build2/ --target cpptest_coverage_report
+- google-chrome ../cpptest-coverage/main/reports/report.html
 ```
