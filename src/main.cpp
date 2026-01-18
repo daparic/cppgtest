@@ -1,10 +1,5 @@
 #include <iostream>
-
-#ifdef GTEST_ENABLE
 #include <gtest/gtest.h>
-#endif
-
-int counter;
 
 int addnum(int a, int b)
 {
@@ -14,25 +9,11 @@ int addnum(int a, int b)
     return a + b;
 }
 
-#ifdef GTEST_ENABLE
-TEST(TestName, Subtest_1)
-{
-    std::cout << counter++ << std::endl;
-    ASSERT_TRUE(1 == 1);
-}
-
-TEST(TestName, Subtest_2)
-{
-    std::cout << counter << std::endl;
-    ASSERT_FALSE(1 == 0);
-}
-
 TEST(TestName, test_addnum1)
 {
     int result = addnum(4, 4);
     ASSERT_TRUE(result == 8);
 }
-#endif
 
 int main(int argc, char *argv[])
 {
